@@ -133,6 +133,14 @@ body{
 }
 
 
+.hero-image{
+    margin-top: 20px; /* Gap between buttons/text and image */
+}
+
+.btns{
+    margin-bottom: 40px;
+}
+
 .footer-section{
     background:#04173f;
     color:white;
